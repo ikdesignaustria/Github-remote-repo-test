@@ -1,3 +1,5 @@
-git init für den start
+git init für den // for intialzinin respositroy
 git add <file>
-git commit -m "your commit message"
+git commit -m "your commit message" asdas 
+jebote caca
+Da
